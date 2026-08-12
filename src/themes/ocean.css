@@ -1,0 +1,68 @@
+/* ============================================================
+   THEME: OCEAN
+   Deep navy, seafoam, cool cyan.
+   ============================================================ */
+
+[data-theme='ocean'] {
+  --bg-primary: #0F172A;
+  --bg-secondary: #1E293B;
+  --bg-tertiary: #334155;
+  --bg-card: #1E293B;
+
+  --border-primary: rgba(148, 163, 184, 0.15);
+  --border-secondary: rgba(148, 163, 184, 0.08);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  --accent: #38BDF8;
+  --accent-hover: #7DD3FC;
+  --accent-glow: rgba(56, 189, 248, 0.2);
+
+  --cell-bg: #1E293B;
+  --cell-bg-black: #090D16;
+  --cell-bg-hover: #334155;
+  --cell-bg-selected: #475569;
+  --cell-bg-word: rgba(56, 189, 248, 0.18);
+  --cell-bg-same: rgba(56, 189, 248, 0.28);
+  --cell-bg-conflict: #F43F5E;
+  --cell-bg-correct: #34D399;
+  --cell-bg-hint: #FBBF24;
+
+  --cell-border: rgba(148, 163, 184, 0.12);
+  --cell-border-focus: #38BDF8;
+
+  --cell-number: #94A3B8;
+  --cell-text-player: #7DD3FC;
+  --cell-text-given: #F8FAFC;
+  --cell-text-conflict: #FFFFFF;
+  --cell-text-correct: #0F172A;
+
+  --keyboard-bg: #1E293B;
+  --keyboard-key-bg: #334155;
+  --keyboard-key-hover: #475569;
+  --keyboard-key-text: #F8FAFC;
+
+  --btn-primary-bg: #38BDF8;
+  --btn-primary-text: #0F172A;
+  --btn-primary-hover: #7DD3FC;
+
+  --btn-secondary-bg: #1E293B;
+  --btn-secondary-text: #94A3B8;
+  --btn-secondary-hover: #334155;
+
+  --btn-danger-bg: #F43F5E;
+  --btn-danger-hover: #FB7185;
+
+  --modal-bg: rgba(15, 23, 42, 0.85);
+  --modal-card-bg: #1E293B;
+
+  --header-bg: transparent;
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.3);
+
+  --diff-easy: #34D399;
+  --diff-medium: #FBBF24;
+  --diff-hard: #F97316;
+  --diff-expert: #F43F5E;
+}

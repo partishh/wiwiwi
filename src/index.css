@@ -1,0 +1,688 @@
+/* ============================================================
+   CROSSWORD MASTER — Global Styles & Design System
+   ============================================================ */
+
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap');
+
+/* --- Theme imports --- */
+@import './themes/midnight.css';
+@import './themes/coffee.css';
+@import './themes/library.css';
+@import './themes/forest.css';
+@import './themes/clay.css';
+@import './themes/autumn.css';
+@import './themes/sakura.css';
+@import './themes/ocean.css';
+@import './themes/lavender.css';
+
+/* ============================================================
+   Reset & Base
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100dvh;
+  transition: background-color 0.4s ease, color 0.4s ease;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  user-select: none;
+}
+
+input, select {
+  font-family: inherit;
+}
+
+/* Font variants */
+[data-font='classic'] {
+  --cell-font: 'Lora', Georgia, serif;
+}
+
+[data-font='modern'] {
+  --cell-font: 'Manrope', system-ui, sans-serif;
+}
+
+/* ============================================================
+   Layout
+   ============================================================ */
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  align-items: center;
+}
+
+.header {
+  width: 100%;
+  background: transparent;
+  padding: 16px 24px;
+  position: absolute;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo {
+  font-family: 'Lora', serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-logo span {
+  color: var(--accent);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.timer-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-primary);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+}
+
+.icon-btn:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.main-content {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  padding: 80px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ============================================================
+   Menu Screen
+   ============================================================ */
+
+.menu-container {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.menu-title {
+  font-family: 'Lora', serif;
+  font-size: 2.8rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.menu-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 500px;
+  margin-top: -16px;
+}
+
+.daily-card {
+  width: 100%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.daily-card-badge {
+  align-self: flex-start;
+  background: var(--accent-glow);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.difficulty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  width: 100%;
+}
+
+.diff-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.diff-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.diff-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+
+.diff-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.btn-primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--btn-primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+  font-weight: 600;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  border: 1px solid var(--border-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--btn-secondary-hover);
+  color: var(--text-primary);
+}
+
+/* ============================================================
+   Game Screen & Layout
+   ============================================================ */
+
+.game-screen {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.game-main-layout {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(320px, 1fr) 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .game-main-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Active Clue Bar */
+.active-clue-bar {
+  width: 100%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 14px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.active-clue-badge {
+  background: var(--accent-glow);
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 4px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.active-clue-text {
+  font-family: 'Lora', serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+/* ============================================================
+   Crossword Grid
+   ============================================================ */
+
+.grid-container-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.crossword-grid {
+  display: grid;
+  background: var(--border-primary);
+  padding: 4px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.crossword-cell {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: var(--cell-bg);
+  border: 1px solid var(--cell-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--cell-font);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--cell-text-player);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  overflow: hidden;
+}
+
+.crossword-cell.black-tile {
+  background: var(--cell-bg-black);
+  cursor: default;
+  border-color: transparent;
+}
+
+.crossword-cell.cell-hover:not(.black-tile) {
+  background: var(--cell-bg-hover);
+}
+
+.crossword-cell.cell-word:not(.black-tile) {
+  background: var(--cell-bg-word);
+}
+
+.crossword-cell.cell-selected:not(.black-tile) {
+  background: var(--cell-bg-selected);
+  border: 2px solid var(--cell-border-focus);
+}
+
+.crossword-cell.cell-conflict {
+  background: var(--cell-bg-conflict) !important;
+  color: var(--cell-text-conflict) !important;
+}
+
+.crossword-cell.cell-correct {
+  background: var(--cell-bg-correct) !important;
+  color: var(--cell-text-correct) !important;
+}
+
+.cell-number-label {
+  position: absolute;
+  top: 2px;
+  left: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  font-family: 'Manrope', sans-serif;
+  color: var(--cell-number);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.cell-direction-arrow {
+  position: absolute;
+  bottom: 2px;
+  right: 4px;
+  font-size: 0.65rem;
+  color: var(--accent);
+  opacity: 0.8;
+}
+
+/* ============================================================
+   Clues Panel
+   ============================================================ */
+
+.clues-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 520px;
+}
+
+.clues-tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--border-primary);
+  padding-bottom: 12px;
+}
+
+.clue-tab-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+}
+
+.clue-tab-btn.active {
+  background: var(--accent-glow);
+  color: var(--accent);
+}
+
+.clues-scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 4px;
+}
+
+.clue-item {
+  display: flex;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.clue-item:hover {
+  background: var(--bg-tertiary);
+}
+
+.clue-item.active-clue {
+  background: var(--accent-glow);
+  border-left: 3px solid var(--accent);
+}
+
+.clue-item.completed-clue {
+  opacity: 0.55;
+  text-decoration: line-through;
+}
+
+.clue-num {
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--accent);
+  min-width: 24px;
+}
+
+.clue-txt {
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+/* ============================================================
+   Controls & Action Toolbar
+   ============================================================ */
+
+.controls-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.control-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: all 0.15s ease;
+  min-width: 68px;
+}
+
+.control-btn:hover:not(:disabled) {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border-color: var(--accent);
+}
+
+.control-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ============================================================
+   Virtual On-Screen Keyboard
+   ============================================================ */
+
+.virtual-keyboard {
+  width: 100%;
+  max-width: 580px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.key-btn {
+  background: var(--keyboard-key-bg);
+  color: var(--keyboard-key-text);
+  font-weight: 700;
+  font-size: 1.05rem;
+  border-radius: 8px;
+  height: 44px;
+  flex: 1;
+  max-width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.1s ease;
+}
+
+.key-btn:active {
+  transform: scale(0.94);
+  background: var(--keyboard-key-hover);
+}
+
+.key-btn.action-key {
+  max-width: 68px;
+  font-size: 0.82rem;
+}
+
+/* ============================================================
+   Modals
+   ============================================================ */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--modal-bg);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-card {
+  background: var(--modal-card-bg);
+  border: 1px solid var(--border-primary);
+  border-radius: 24px;
+  padding: 32px;
+  width: 100%;
+  max-width: 540px;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-title {
+  font-family: 'Lora', serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-secondary);
+}
+
+.setting-label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.setting-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.swatch-item {
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  background: var(--bg-tertiary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.swatch-item.selected {
+  border-color: var(--accent);
+}
+
+.swatch-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}

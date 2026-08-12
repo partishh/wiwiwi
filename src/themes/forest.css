@@ -1,0 +1,68 @@
+/* ============================================================
+   THEME: FOREST
+   Deep moss green, sage, warm amber.
+   ============================================================ */
+
+[data-theme='forest'] {
+  --bg-primary: #152219;
+  --bg-secondary: #1E3024;
+  --bg-tertiary: #273E2F;
+  --bg-card: #1E3024;
+
+  --border-primary: rgba(149, 185, 159, 0.15);
+  --border-secondary: rgba(149, 185, 159, 0.08);
+
+  --text-primary: #E2ECE5;
+  --text-secondary: #95B99F;
+  --text-muted: #64886E;
+
+  --accent: #52B788;
+  --accent-hover: #74C69D;
+  --accent-glow: rgba(82, 183, 136, 0.2);
+
+  --cell-bg: #1E3024;
+  --cell-bg-black: #0D1610;
+  --cell-bg-hover: #273E2F;
+  --cell-bg-selected: #314C3B;
+  --cell-bg-word: rgba(82, 183, 136, 0.16);
+  --cell-bg-same: rgba(82, 183, 136, 0.26);
+  --cell-bg-conflict: #E63946;
+  --cell-bg-correct: #52B788;
+  --cell-bg-hint: #E9C46A;
+
+  --cell-border: rgba(149, 185, 159, 0.12);
+  --cell-border-focus: #52B788;
+
+  --cell-number: #95B99F;
+  --cell-text-player: #74C69D;
+  --cell-text-given: #E2ECE5;
+  --cell-text-conflict: #FFFFFF;
+  --cell-text-correct: #152219;
+
+  --keyboard-bg: #1E3024;
+  --keyboard-key-bg: #273E2F;
+  --keyboard-key-hover: #314C3B;
+  --keyboard-key-text: #E2ECE5;
+
+  --btn-primary-bg: #52B788;
+  --btn-primary-text: #152219;
+  --btn-primary-hover: #74C69D;
+
+  --btn-secondary-bg: #1E3024;
+  --btn-secondary-text: #95B99F;
+  --btn-secondary-hover: #273E2F;
+
+  --btn-danger-bg: #E63946;
+  --btn-danger-hover: #F0535E;
+
+  --modal-bg: rgba(21, 34, 25, 0.85);
+  --modal-card-bg: #1E3024;
+
+  --header-bg: transparent;
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.3);
+
+  --diff-easy: #52B788;
+  --diff-medium: #E9C46A;
+  --diff-hard: #F4A261;
+  --diff-expert: #E63946;
+}

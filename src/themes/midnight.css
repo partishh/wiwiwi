@@ -1,0 +1,69 @@
+/* ============================================================
+   THEME: MIDNIGHT
+   Deep charcoal, muted blue, soft moonlight.
+   ============================================================ */
+
+[data-theme='midnight'] {
+  --bg-primary: #1C1E24;
+  --bg-secondary: #252830;
+  --bg-tertiary: #2D313A;
+  --bg-card: #252830;
+
+  --border-primary: rgba(162, 177, 202, 0.15);
+  --border-secondary: rgba(162, 177, 202, 0.08);
+
+  --text-primary: #E5E9F0;
+  --text-secondary: #A2B1CA;
+  --text-muted: #71819B;
+
+  --accent: #81A1C1;
+  --accent-hover: #88C0D0;
+  --accent-glow: rgba(129, 161, 193, 0.2);
+
+  /* Crossword-specific */
+  --cell-bg: #252830;
+  --cell-bg-black: #121418;
+  --cell-bg-hover: #2D313A;
+  --cell-bg-selected: #3B4252;
+  --cell-bg-word: rgba(129, 161, 193, 0.16);
+  --cell-bg-same: rgba(129, 161, 193, 0.25);
+  --cell-bg-conflict: #BF616A;
+  --cell-bg-correct: #A3BE8C;
+  --cell-bg-hint: #EBCB8B;
+
+  --cell-border: rgba(162, 177, 202, 0.12);
+  --cell-border-focus: #81A1C1;
+
+  --cell-number: #A2B1CA;
+  --cell-text-player: #88C0D0;
+  --cell-text-given: #E5E9F0;
+  --cell-text-conflict: #E5E9F0;
+  --cell-text-correct: #1C1E24;
+
+  --keyboard-bg: #252830;
+  --keyboard-key-bg: #2D313A;
+  --keyboard-key-hover: #3B4252;
+  --keyboard-key-text: #E5E9F0;
+
+  --btn-primary-bg: #81A1C1;
+  --btn-primary-text: #1C1E24;
+  --btn-primary-hover: #88C0D0;
+
+  --btn-secondary-bg: #252830;
+  --btn-secondary-text: #A2B1CA;
+  --btn-secondary-hover: #2D313A;
+
+  --btn-danger-bg: #BF616A;
+  --btn-danger-hover: #D08770;
+
+  --modal-bg: rgba(28, 30, 36, 0.85);
+  --modal-card-bg: #252830;
+
+  --header-bg: transparent;
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.25);
+
+  --diff-easy: #A3BE8C;
+  --diff-medium: #EBCB8B;
+  --diff-hard: #D08770;
+  --diff-expert: #BF616A;
+}

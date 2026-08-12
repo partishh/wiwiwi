@@ -1,0 +1,68 @@
+/* ============================================================
+   THEME: SAKURA
+   Soft cherry blossom pink, slate, warm white.
+   ============================================================ */
+
+[data-theme='sakura'] {
+  --bg-primary: #1F191D;
+  --bg-secondary: #2B2228;
+  --bg-tertiary: #372C33;
+  --bg-card: #2B2228;
+
+  --border-primary: rgba(244, 194, 214, 0.15);
+  --border-secondary: rgba(244, 194, 214, 0.08);
+
+  --text-primary: #FAF0F4;
+  --text-secondary: #F4C2D6;
+  --text-muted: #B88AA0;
+
+  --accent: #E5989B;
+  --accent-hover: #FFB5A7;
+  --accent-glow: rgba(229, 152, 155, 0.2);
+
+  --cell-bg: #2B2228;
+  --cell-bg-black: #141013;
+  --cell-bg-hover: #372C33;
+  --cell-bg-selected: #453740;
+  --cell-bg-word: rgba(229, 152, 155, 0.18);
+  --cell-bg-same: rgba(229, 152, 155, 0.28);
+  --cell-bg-conflict: #D65A68;
+  --cell-bg-correct: #8EA885;
+  --cell-bg-hint: #F7D698;
+
+  --cell-border: rgba(244, 194, 214, 0.12);
+  --cell-border-focus: #E5989B;
+
+  --cell-number: #F4C2D6;
+  --cell-text-player: #FFB5A7;
+  --cell-text-given: #FAF0F4;
+  --cell-text-conflict: #FFFFFF;
+  --cell-text-correct: #1F191D;
+
+  --keyboard-bg: #2B2228;
+  --keyboard-key-bg: #372C33;
+  --keyboard-key-hover: #453740;
+  --keyboard-key-text: #FAF0F4;
+
+  --btn-primary-bg: #E5989B;
+  --btn-primary-text: #1F191D;
+  --btn-primary-hover: #FFB5A7;
+
+  --btn-secondary-bg: #2B2228;
+  --btn-secondary-text: #F4C2D6;
+  --btn-secondary-hover: #372C33;
+
+  --btn-danger-bg: #D65A68;
+  --btn-danger-hover: #E37380;
+
+  --modal-bg: rgba(31, 25, 29, 0.85);
+  --modal-card-bg: #2B2228;
+
+  --header-bg: transparent;
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.3);
+
+  --diff-easy: #8EA885;
+  --diff-medium: #F7D698;
+  --diff-hard: #E5989B;
+  --diff-expert: #D65A68;
+}

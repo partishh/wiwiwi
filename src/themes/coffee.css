@@ -1,0 +1,68 @@
+/* ============================================================
+   THEME: COFFEE
+   Warm espresso, mocha, cream.
+   ============================================================ */
+
+[data-theme='coffee'] {
+  --bg-primary: #1C1917;
+  --bg-secondary: #292524;
+  --bg-tertiary: #383230;
+  --bg-card: #292524;
+
+  --border-primary: rgba(215, 185, 155, 0.15);
+  --border-secondary: rgba(215, 185, 155, 0.08);
+
+  --text-primary: #F5E6D3;
+  --text-secondary: #D7B99B;
+  --text-muted: #A88B70;
+
+  --accent: #D4A373;
+  --accent-hover: #FAEDCD;
+  --accent-glow: rgba(212, 163, 115, 0.2);
+
+  --cell-bg: #292524;
+  --cell-bg-black: #12100F;
+  --cell-bg-hover: #383230;
+  --cell-bg-selected: #443C39;
+  --cell-bg-word: rgba(212, 163, 115, 0.18);
+  --cell-bg-same: rgba(212, 163, 115, 0.28);
+  --cell-bg-conflict: #C96A58;
+  --cell-bg-correct: #A3B18A;
+  --cell-bg-hint: #E9C46A;
+
+  --cell-border: rgba(215, 185, 155, 0.12);
+  --cell-border-focus: #D4A373;
+
+  --cell-number: #D7B99B;
+  --cell-text-player: #FAEDCD;
+  --cell-text-given: #F5E6D3;
+  --cell-text-conflict: #F5E6D3;
+  --cell-text-correct: #1C1917;
+
+  --keyboard-bg: #292524;
+  --keyboard-key-bg: #383230;
+  --keyboard-key-hover: #443C39;
+  --keyboard-key-text: #F5E6D3;
+
+  --btn-primary-bg: #D4A373;
+  --btn-primary-text: #1C1917;
+  --btn-primary-hover: #FAEDCD;
+
+  --btn-secondary-bg: #292524;
+  --btn-secondary-text: #D7B99B;
+  --btn-secondary-hover: #383230;
+
+  --btn-danger-bg: #C96A58;
+  --btn-danger-hover: #DB7B69;
+
+  --modal-bg: rgba(28, 25, 23, 0.85);
+  --modal-card-bg: #292524;
+
+  --header-bg: transparent;
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.3);
+
+  --diff-easy: #A3B18A;
+  --diff-medium: #E9C46A;
+  --diff-hard: #F4A261;
+  --diff-expert: #E76F51;
+}

@@ -1,0 +1,68 @@
+/* ============================================================
+   THEME: CLAY
+   Terracotta, warm sand, blush.
+   ============================================================ */
+
+[data-theme='clay'] {
+  --bg-primary: #251D1A;
+  --bg-secondary: #332824;
+  --bg-tertiary: #423530;
+  --bg-card: #332824;
+
+  --border-primary: rgba(224, 185, 171, 0.15);
+  --border-secondary: rgba(224, 185, 171, 0.08);
+
+  --text-primary: #FAF0EC;
+  --text-secondary: #E0B9AB;
+  --text-muted: #AF8B7E;
+
+  --accent: #E07A5F;
+  --accent-hover: #F29E85;
+  --accent-glow: rgba(224, 122, 95, 0.2);
+
+  --cell-bg: #332824;
+  --cell-bg-black: #171210;
+  --cell-bg-hover: #423530;
+  --cell-bg-selected: #52423C;
+  --cell-bg-word: rgba(224, 122, 95, 0.18);
+  --cell-bg-same: rgba(224, 122, 95, 0.28);
+  --cell-bg-conflict: #D94E4E;
+  --cell-bg-correct: #81B29A;
+  --cell-bg-hint: #F2CC8F;
+
+  --cell-border: rgba(224, 185, 171, 0.12);
+  --cell-border-focus: #E07A5F;
+
+  --cell-number: #E0B9AB;
+  --cell-text-player: #F29E85;
+  --cell-text-given: #FAF0EC;
+  --cell-text-conflict: #FFFFFF;
+  --cell-text-correct: #251D1A;
+
+  --keyboard-bg: #332824;
+  --keyboard-key-bg: #423530;
+  --keyboard-key-hover: #52423C;
+  --keyboard-key-text: #FAF0EC;
+
+  --btn-primary-bg: #E07A5F;
+  --btn-primary-text: #251D1A;
+  --btn-primary-hover: #F29E85;
+
+  --btn-secondary-bg: #332824;
+  --btn-secondary-text: #E0B9AB;
+  --btn-secondary-hover: #423530;
+
+  --btn-danger-bg: #D94E4E;
+  --btn-danger-hover: #E46666;
+
+  --modal-bg: rgba(37, 29, 26, 0.85);
+  --modal-card-bg: #332824;
+
+  --header-bg: transparent;
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.3);
+
+  --diff-easy: #81B29A;
+  --diff-medium: #F2CC8F;
+  --diff-hard: #E07A5F;
+  --diff-expert: #D94E4E;
+}
